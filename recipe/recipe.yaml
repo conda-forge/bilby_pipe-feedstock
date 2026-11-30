@@ -8,7 +8,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/b/bilby_pipe/bilby_pipe-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/b/bilby_pipe/bilby_pipe-${{ version }}.tar.gz
   sha256: 92171de17c8db09246e556736df54f6bf877f349a2cd35fba499cfdbfcd2dd6b
 
 build:
