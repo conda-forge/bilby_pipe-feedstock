@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.10.4"
+  version: "1.10.5"
 
 package:
   name: bilby_pipe
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/b/bilby_pipe/bilby_pipe-${{ version }}.tar.gz
-  sha256: 92171de17c8db09246e556736df54f6bf877f349a2cd35fba499cfdbfcd2dd6b
+  sha256: 381cd6d901cd3773e76bdb2c0d3f174e0c12793f79de16a91e5e9aadf6aaff56
 
 build:
   number: 0
