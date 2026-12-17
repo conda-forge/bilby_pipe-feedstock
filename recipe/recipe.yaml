@@ -46,7 +46,7 @@ requirements:
   run:
     - astropy-base
     - bilby >=2.4.0
-    - configargparse<1.10
+    - configargparse <1.10
     - corner
     - gwosc
     - gwpy >=4.0.0
