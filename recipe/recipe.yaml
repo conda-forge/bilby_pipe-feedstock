@@ -41,12 +41,12 @@ requirements:
   host:
     - pip
     - python ${{ python_min }}.*
-    - setuptools >=66.1.0
+    - setuptools >=42
     - setuptools-scm >=3.4.3
   run:
     - astropy-base
-    - bilby >=2.8.2
-    - configargparse
+    - bilby >=2.4.0
+    - configargparse<1.10
     - corner
     - gwosc
     - gwpy >=4.0.0
@@ -57,7 +57,11 @@ requirements:
     - plotly
     - pycondor >=0.6
     - python >=${{ python_min }}
+    - dynesty >=1.0.0
+    - future
     - igwn-ligolw >=1.8.0
+    - scipy >=1.2.0
+    - seaborn
     - tqdm
     # for bilby[gw]
     - astropy-base >=5
